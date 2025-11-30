@@ -1,0 +1,20 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../project_2.srcs/sources_1/new/ALU.sv" \
+"../../../../project_2.srcs/sources_1/new/MUX.sv" \
+"../../../../project_2.srcs/sources_1/new/PC.sv" \
+"../../../../project_2.srcs/sources_1/new/Reg_zero_flag.sv" \
+"../../../../project_2.srcs/sources_1/new/Register_file.sv" \
+"../../../../project_2.srcs/sources_1/new/basic_computer.sv" \
+"../../../../project_2.srcs/sources_1/new/control_block.sv" \
+"../../../../project_2.srcs/sources_1/new/data_mem.sv" \
+"../../../../project_2.srcs/sources_1/new/instr_mem.sv" \
+"../../../../project_2.srcs/sources_1/new/procesor.sv" \
+"../../../../project_2.srcs/sources_1/new/ralu.sv" \
+"../../../../project_2.srcs/sim_1/new/Basic_computer_tb.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
