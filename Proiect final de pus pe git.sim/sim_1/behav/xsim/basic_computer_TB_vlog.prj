@@ -1,0 +1,20 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../project_partea2_apb.srcs/sources_1/new/ALU.sv" \
+"../../../../project_partea2_apb.srcs/sources_1/new/MUX.sv" \
+"../../../../project_partea2_apb.srcs/sources_1/new/PC.sv" \
+"../../../../project_partea2_apb.srcs/sources_1/new/RALU.sv" \
+"../../../../project_partea2_apb.srcs/sources_1/new/REGISTER_FILE.sv" \
+"../../../../project_partea2_apb.srcs/sources_1/new/REG_ZERO_FLAG.sv" \
+"../../../../project_partea2_apb.srcs/sources_1/new/basic_computer.sv" \
+"../../../../project_partea2_apb.srcs/sources_1/new/control_block.sv" \
+"../../../../project_partea2_apb.srcs/sources_1/new/data_mem.sv" \
+"../../../../project_partea2_apb.srcs/sources_1/new/instr_mem.sv" \
+"../../../../project_partea2_apb.srcs/sources_1/new/processor.sv" \
+"../../../../project_partea2_apb.srcs/sim_1/new/basic_computer_TB.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
